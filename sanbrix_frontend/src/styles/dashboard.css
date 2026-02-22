@@ -1,0 +1,60 @@
+/* ===== PAGE BACKGROUND ===== */
+.page-gradient {
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    #3E2415 0%,
+    #5D361F 35%,
+    #E8D9A8 50%,
+    #5D361F 65%,
+    #3E2415 100%
+  );
+  padding: 30px 0;
+}
+
+/* ===== GLASS CARD ===== */
+.glass-card {
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 16px;
+  border: none;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== HEADER CARD ===== */
+.card-header-gradient {
+  background: linear-gradient(90deg, #5D361F, #E8D9A8);
+  color: #fff;
+  padding: 12px;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* ===== SUMMARY STRIP ===== */
+.summary-strip {
+  background: rgba(0, 0, 0, 0.05);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+/* ===== PIE CHART CARD ===== */
+.chart-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+/* ===== LIST ITEMS ===== */
+.list-group-item {
+  border-radius: 10px !important;
+  margin-bottom: 8px;
+}
+
+/* ===== MOBILE FIX ===== */
+@media (max-width: 768px) {
+  .chart-card {
+    max-width: 100% !important;
+  }
+}

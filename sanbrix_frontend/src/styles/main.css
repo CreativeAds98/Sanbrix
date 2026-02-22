@@ -1,0 +1,92 @@
+.page-content::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: url("../assets/background2.jpg") center center / cover no-repeat;
+  z-index: -1;
+  transform: translateZ(0);
+}
+.page-content {
+  color: #f9f8f8;
+  min-height: calc(100vh - 130px);
+  width:100%; 
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+/* ================= PAGE BACKGROUND ================= */
+.page-gradient {
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    #3E2415 0%,
+    #5D361F 35%,
+    #E8D9A8 50%,
+    #5D361F 65%,
+    #E8D9A8 100%
+  );
+  padding: 2rem 0;
+}
+
+/* ================= CARD BASE ================= */
+.card-soft {
+  background: #ffffff;
+  border-radius: 14px;
+  border: none;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.18);
+}
+
+/* ================= GRADIENT BORDER ================= */
+.card-gradient-border {
+  position: relative;
+  overflow: hidden;
+}
+
+.card-gradient-border::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 2px;
+  background: linear-gradient(
+    135deg,
+    #3E2415,
+    #5D361F,
+    #E8D9A8
+  );
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+/* ================= CARD HEADER STRIP ================= */
+.card-header-gradient {
+  background: linear-gradient(
+    135deg,
+    #3E2415,
+    #5D361F
+  );
+  color: #f4f1ea;
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* ================= GLASS SUMMARY CARD ================= */
+.glass-card {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+/* ================= PROGRESS BAR ================= */
+.progress-bar-gradient {
+  background: linear-gradient(
+    135deg,
+    #5D361F,
+    #E8D9A8
+  );
+}
