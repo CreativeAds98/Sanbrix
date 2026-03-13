@@ -139,3 +139,10 @@ class UserTask(models.Model):
 
     def __str__(self):
         return f"{self.task.name} → {self.assigned_to.email}"
+
+
+
+ 
+
+
+
